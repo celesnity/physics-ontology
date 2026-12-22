@@ -1,0 +1,894 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<urn:physics-ontology:concept:acoustic-scattering> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:sound> ;
+    skos:definition "Redirection of sound by obstacles or spatial changes in a medium."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Acoustic scattering"@en .
+
+<urn:physics-ontology:concept:aerodynamics> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:fluid-flow> ;
+    skos:definition "Study of air and other gases flowing around bodies."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Aerodynamics"@en .
+
+<urn:physics-ontology:concept:atomic-nucleus> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:nuclear-and-particle-physics> ;
+    skos:definition "Bound system of protons and neutrons in an atom."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Atomic nucleus"@en .
+
+<urn:physics-ontology:concept:buoyancy> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:fluid-mechanics> ;
+    skos:definition "Net fluid force on an immersed object due to pressure variation."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Buoyancy"@en .
+
+<urn:physics-ontology:concept:calibration> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:measurement-instrument> ;
+    skos:definition "Establishing a relation between reference quantities and instrument indications."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Calibration"@en .
+
+<urn:physics-ontology:concept:capacitance> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:electromagnetism> ;
+    skos:definition "Charge stored per unit potential difference."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Capacitance"@en .
+
+<urn:physics-ontology:concept:compressible-flow> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:fluid-flow> ;
+    skos:definition "Flow in which density variations are significant."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Compressible flow"@en .
+
+<urn:physics-ontology:concept:conservation-of-momentum> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:mechanics> ;
+    skos:definition "Total momentum stays constant when net external impulse vanishes."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Conservation of momentum"@en .
+
+<urn:physics-ontology:concept:cosmology> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:astrophysics-and-cosmology> ;
+    skos:definition "Study of the universe's large-scale structure and evolution."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Cosmology"@en .
+
+<urn:physics-ontology:concept:crystal-lattice> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:condensed-matter-physics> ;
+    skos:definition "Periodic array of points representing translational order."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Crystal lattice"@en .
+
+<urn:physics-ontology:concept:density-functional-theory> a skos:Concept ;
+    skos:altLabel "DFT"@en ;
+    skos:broader <urn:physics-ontology:concept:condensed-matter-physics> ;
+    skos:definition "Electronic structure framework formulated in terms of electron density."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Density functional theory"@en .
+
+<urn:physics-ontology:concept:diffraction> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:optics> ;
+    skos:definition "Spreading and interference of a wave near boundaries or openings."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Diffraction"@en .
+
+<urn:physics-ontology:concept:doppler-effect> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:waves-and-acoustics> ;
+    skos:definition "Frequency shift associated with relative motion of a source and observer."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Doppler effect"@en .
+
+<urn:physics-ontology:concept:dynamics> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:mechanics> ;
+    skos:definition "Study of the causes of motion."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Dynamics"@en .
+
+<urn:physics-ontology:concept:ed-acceptance-criteria> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-requirements> ;
+    skos:definition "Conditions and thresholds used to judge whether the available evidence satisfies a requirement."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Acceptance criteria"@en .
+
+<urn:physics-ontology:concept:ed-concept-generation> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-concepts> ;
+    skos:definition "Producing several credible solution ideas before committing to an approach."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Concept generation"@en .
+
+<urn:physics-ontology:concept:ed-configuration-management> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-production> ;
+    skos:definition "Tracking design versions, governing approved changes, and preserving agreement between the design and its records."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Configuration management"@en .
+
+<urn:physics-ontology:concept:ed-design-brief> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-framing> ;
+    skos:definition "A concise statement of the design challenge, intended users, and goals that guides further exploration."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Design brief"@en .
+
+<urn:physics-ontology:concept:ed-design-constraint> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-requirements> ;
+    skos:definition "A boundary on acceptable solutions, such as a resource limit, interface condition, or applicable standard."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Design constraint"@en .
+
+<urn:physics-ontology:concept:ed-design-for-manufacturing> a skos:Concept ;
+    skos:altLabel "DFM"@en ;
+    skos:broader <urn:physics-ontology:concept:ed-production> ;
+    skos:definition "Adapting the product architecture, materials, and parts to the capabilities and economics of production processes."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Design for manufacturing"@en .
+
+<urn:physics-ontology:concept:ed-design-risk> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-concepts> ;
+    skos:definition "Identifying uncertainty that could affect design objectives and deciding how to monitor or reduce it."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Design risk assessment"@en .
+
+<urn:physics-ontology:concept:ed-double-diamond> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-framing> ;
+    skos:definition "A design framework that alternates opening up options and narrowing choices across discovery, definition, development, and delivery."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Double Diamond"@en .
+
+<urn:physics-ontology:concept:ed-functional-decomposition> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-architecture> ;
+    skos:definition "Breaking a system objective into smaller functions and tracking how they contribute to the overall result."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Functional decomposition"@en .
+
+<urn:physics-ontology:concept:ed-interface-definition> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-architecture> ;
+    skos:definition "Specifying how elements exchange material, energy, information, or loads and the conditions each side must meet."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Interface definition"@en .
+
+<urn:physics-ontology:concept:ed-product-architecture> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-architecture> ;
+    skos:definition "The assignment of product functions to physical elements and the definition of interactions among those elements."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Product architecture"@en .
+
+<urn:physics-ontology:concept:ed-product-transition> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-production> ;
+    skos:definition "Preparing a realized product and supporting information for handover to its intended user or production team."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Product transition"@en .
+
+<urn:physics-ontology:concept:ed-prototyping> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-analysis> ;
+    skos:definition "Building a representation of a design to learn about selected functions, interactions, or manufacturing questions."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Prototyping"@en .
+
+<urn:physics-ontology:concept:ed-system-architecture> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-architecture> ;
+    skos:definition "The organization of system elements and their interactions in delivering the required functions."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "System architecture"@en .
+
+<urn:physics-ontology:concept:ed-use-scenario> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-framing> ;
+    skos:definition "A description of how people or systems interact with a proposed solution in a particular context."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Use scenario"@en .
+
+<urn:physics-ontology:concept:electric-charge> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:electromagnetism> ;
+    skos:definition "Property determining a body's electromagnetic interaction."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Electric charge"@en .
+
+<urn:physics-ontology:concept:electric-current> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:electromagnetism> ;
+    skos:definition "Rate of net charge flow."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Electric current"@en .
+
+<urn:physics-ontology:concept:electric-field> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:electromagnetism> ;
+    skos:definition "Electric force per unit test charge."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Electric field"@en .
+
+<urn:physics-ontology:concept:electric-potential> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:electromagnetism> ;
+    skos:definition "Electric potential energy per unit charge."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Electric potential"@en .
+
+<urn:physics-ontology:concept:electrical-resistance> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:electromagnetism> ;
+    skos:definition "Ratio of voltage to current for an ohmic element."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Electrical resistance"@en .
+
+<urn:physics-ontology:concept:electromagnetic-induction> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:electromagnetism> ;
+    skos:definition "Production of electromotive force by changing magnetic flux."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Electromagnetic induction"@en .
+
+<urn:physics-ontology:concept:electromagnetic-wave> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:electromagnetism> ;
+    skos:definition "Propagating disturbance of electric and magnetic fields."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Electromagnetic wave"@en .
+
+<urn:physics-ontology:concept:electronic-band-structure> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:condensed-matter-physics> ;
+    skos:definition "Allowed electron energies as a function of crystal momentum."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Electronic band structure"@en .
+
+<urn:physics-ontology:concept:entropy> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:thermodynamics> ;
+    skos:definition "State quantity used to describe energy dispersal and the direction of spontaneous processes."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Entropy"@en .
+
+<urn:physics-ontology:concept:first-law-of-thermodynamics> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:thermodynamics> ;
+    skos:definition "Energy balance relating changes in internal energy to heat and work."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "First law of thermodynamics"@en .
+
+<urn:physics-ontology:concept:force> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:mechanics> ;
+    skos:definition "An interaction that can change the momentum of a system."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Force"@en .
+
+<urn:physics-ontology:concept:gravitation> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:mechanics> ;
+    skos:definition "Attractive interaction associated with mass and energy."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Gravitation"@en .
+
+<urn:physics-ontology:concept:gravitational-wave> a skos:Concept ;
+    skos:altLabel "GW"@en ;
+    skos:broader <urn:physics-ontology:concept:astrophysics-and-cosmology>,
+        <urn:physics-ontology:concept:relativity> ;
+    skos:definition "Propagating perturbation of spacetime geometry."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Gravitational wave"@en .
+
+<urn:physics-ontology:concept:hydraulics> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:fluid-mechanics> ;
+    skos:definition "Use and study of liquids under pressure."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Hydraulics"@en .
+
+<urn:physics-ontology:concept:hydrostatics> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:fluid-mechanics> ;
+    skos:definition "Study of fluids in mechanical equilibrium."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Hydrostatics"@en .
+
+<urn:physics-ontology:concept:interferometry> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:optics> ;
+    skos:definition "Measurement using the interference of waves."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Interferometry"@en .
+
+<urn:physics-ontology:concept:internal-energy> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:thermodynamics> ;
+    skos:definition "Energy stored in the microscopic degrees of freedom of a system."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Internal energy"@en .
+
+<urn:physics-ontology:concept:kinematics> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:mechanics> ;
+    skos:definition "Description of motion using position, velocity and acceleration."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Kinematics"@en .
+
+<urn:physics-ontology:concept:kinetic-energy> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:mechanics> ;
+    skos:definition "Energy associated with motion."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Kinetic energy"@en .
+
+<urn:physics-ontology:concept:magnetic-field> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:electromagnetism> ;
+    skos:definition "Vector field contributing to forces on moving charges and magnetic dipoles."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Magnetic field"@en .
+
+<urn:physics-ontology:concept:magnetohydrodynamics> a skos:Concept ;
+    skos:altLabel "MHD"@en ;
+    skos:broader <urn:physics-ontology:concept:electromagnetism>,
+        <urn:physics-ontology:concept:fluid-mechanics> ;
+    skos:definition "Study of the coupled flow and electromagnetic fields of an electrically conducting fluid."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Magnetohydrodynamics"@en .
+
+<urn:physics-ontology:concept:maxwell-equations> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:electromagnetism> ;
+    skos:definition "Equations relating electromagnetic fields to charges and currents."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Maxwell equations"@en .
+
+<urn:physics-ontology:concept:measurement-uncertainty> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:measurement-and-metrology> ;
+    skos:definition "Quantity describing the dispersion of values associated with a measurement."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Measurement uncertainty"@en .
+
+<urn:physics-ontology:concept:molecular-structure> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:quantum-mechanics> ;
+    skos:definition "Spatial organization and bonding of atoms in a molecule."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Molecular structure"@en .
+
+<urn:physics-ontology:concept:momentum> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:mechanics> ;
+    skos:definition "A vector equal to mass times velocity in nonrelativistic particle mechanics."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Momentum"@en .
+
+<urn:physics-ontology:concept:neutron-star> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:astrophysics-and-cosmology> ;
+    skos:definition "Compact stellar remnant supported by dense nuclear matter."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Neutron star"@en .
+
+<urn:physics-ontology:concept:nuclear-fusion> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:nuclear-and-particle-physics> ;
+    skos:definition "Process in which light nuclei combine into heavier nuclei."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Nuclear fusion"@en .
+
+<urn:physics-ontology:concept:oscillation> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:mechanics> ;
+    skos:definition "Repeated variation about a reference state."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Oscillation"@en .
+
+<urn:physics-ontology:concept:particle-detector> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:particle-collision> ;
+    skos:definition "Instrument that records signals produced by passing or interacting particles."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Particle detector"@en .
+
+<urn:physics-ontology:concept:phonon> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:condensed-matter-physics> ;
+    skos:definition "Quantum of a normal mode of lattice vibrations."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Phonon"@en .
+
+<urn:physics-ontology:concept:physical-quantity> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:measurement-and-metrology> ;
+    skos:definition "Measurable property expressible by a value and a reference."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Physical quantity"@en .
+
+<urn:physics-ontology:concept:polarization> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:optics> ;
+    skos:definition "Orientation and evolution of transverse field oscillations."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Polarization"@en .
+
+<urn:physics-ontology:concept:quantum-harmonic-oscillator> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:quantum-mechanics> ;
+    skos:definition "Quantum description of a system with a quadratic potential."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Quantum harmonic oscillator"@en .
+
+<urn:physics-ontology:concept:quantum-state> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:quantum-mechanics> ;
+    skos:definition "Mathematical description used to predict measurement outcomes."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Quantum state"@en .
+
+<urn:physics-ontology:concept:quantum-superposition> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:quantum-mechanics> ;
+    skos:definition "Formation of a quantum state from linear combinations of state vectors."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Quantum superposition"@en .
+
+<urn:physics-ontology:concept:quantum-tunneling> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:quantum-mechanics> ;
+    skos:definition "Quantum transmission across a barrier that is classically forbidden at the same energy."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Quantum tunneling"@en .
+
+<urn:physics-ontology:concept:radioactive-decay> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:nuclear-and-particle-physics> ;
+    skos:definition "Spontaneous transformation of an unstable nucleus."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Radioactive decay"@en .
+
+<urn:physics-ontology:concept:rayleigh-benard-convection> a skos:Concept ;
+    skos:altLabel "Rayleigh-Benard convection"@en ;
+    skos:broader <urn:physics-ontology:concept:convection>,
+        <urn:physics-ontology:concept:fluid-flow> ;
+    skos:definition "Buoyancy-driven flow in a fluid layer heated from below."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Rayleigh–Bénard convection"@en .
+
+<urn:physics-ontology:concept:rayleigh-taylor-instability> a skos:Concept ;
+    skos:altLabel "Rayleigh-Taylor instability"@en ;
+    skos:broader <urn:physics-ontology:concept:fluid-flow> ;
+    skos:definition "Instability of an accelerated interface when the denser fluid is supported by the lighter fluid."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Rayleigh–Taylor instability"@en .
+
+<urn:physics-ontology:concept:reaction-diffusion> a skos:Concept ;
+    skos:altLabel "Reaction-diffusion"@en ;
+    skos:broader <urn:physics-ontology:concept:fluid-mechanics> ;
+    skos:definition "Spatiotemporal evolution governed by local reactions and diffusion."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Reaction–diffusion"@en .
+
+<urn:physics-ontology:concept:reflection> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:geometric-optics> ;
+    skos:definition "Redirection of a wave back into its incident medium."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Reflection"@en .
+
+<urn:physics-ontology:concept:refraction> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:geometric-optics> ;
+    skos:definition "Change in propagation direction across regions with different wave speeds."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Refraction"@en .
+
+<urn:physics-ontology:concept:resonance> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:waves-and-acoustics> ;
+    skos:definition "Enhanced response to driving near a characteristic frequency."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Resonance"@en .
+
+<urn:physics-ontology:concept:rotational-motion> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:mechanics> ;
+    skos:definition "Motion about an axis or changing orientation."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Rotational motion"@en .
+
+<urn:physics-ontology:concept:schrodinger-equation> a skos:Concept ;
+    skos:altLabel "Schrödinger equation"@en ;
+    skos:broader <urn:physics-ontology:concept:quantum-mechanics> ;
+    skos:definition "Equation governing nonrelativistic quantum state evolution."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Schrodinger equation"@en .
+
+<urn:physics-ontology:concept:second-law-of-thermodynamics> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:thermodynamics> ;
+    skos:definition "For an isolated system, entropy cannot decrease in a spontaneous process."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Second law of thermodynamics"@en .
+
+<urn:physics-ontology:concept:semiconductor> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:condensed-matter-physics> ;
+    skos:definition "Material whose conductivity can be tuned by carriers, doping or temperature."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Semiconductor"@en .
+
+<urn:physics-ontology:concept:si-unit> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:measurement-and-metrology> ;
+    skos:definition "Unit belonging to the International System of Units."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "SI unit"@en .
+
+<urn:physics-ontology:concept:spacetime> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:relativity> ;
+    skos:definition "Unified description of spatial and temporal coordinates."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Spacetime"@en .
+
+<urn:physics-ontology:concept:spin> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:quantum-mechanics> ;
+    skos:definition "Intrinsic angular momentum of a quantum system."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Spin"@en .
+
+<urn:physics-ontology:concept:standard-model> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:nuclear-and-particle-physics> ;
+    skos:definition "Quantum field theory of known elementary particles and their strong, weak and electromagnetic interactions."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Standard Model"@en .
+
+<urn:physics-ontology:concept:standing-wave> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:mechanical-wave> ;
+    skos:definition "Superposition producing fixed nodes and antinodes."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Standing wave"@en .
+
+<urn:physics-ontology:concept:superconductivity> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:condensed-matter-physics> ;
+    skos:definition "Phase with vanishing electrical resistance and characteristic magnetic response."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Superconductivity"@en .
+
+<urn:physics-ontology:concept:supernova> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:astrophysics-and-cosmology> ;
+    skos:definition "Explosive stellar transient associated with processes such as core collapse."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Supernova"@en .
+
+<urn:physics-ontology:concept:temperature> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:thermodynamics> ;
+    skos:definition "Quantity that characterizes thermal state and determines the direction of spontaneous heat flow."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Temperature"@en .
+
+<urn:physics-ontology:concept:thermal-conduction> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:heat-transfer> ;
+    skos:definition "Heat transfer through matter without bulk transport of the medium."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Thermal conduction"@en .
+
+<urn:physics-ontology:concept:thermal-radiation> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:heat-transfer> ;
+    skos:definition "Electromagnetic radiation emitted because of temperature."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Thermal radiation"@en .
+
+<urn:physics-ontology:concept:time-dilation> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:special-relativity> ;
+    skos:definition "Difference in elapsed proper time along different trajectories."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Time dilation"@en .
+
+<urn:physics-ontology:concept:viscoelasticity> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:material-properties> ;
+    skos:definition "Material response combining viscous and elastic behavior."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Viscoelasticity"@en .
+
+<urn:physics-ontology:concept:viscosity> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:fluid-mechanics> ;
+    skos:definition "Resistance to deformation or relative motion within a fluid."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Viscosity"@en .
+
+<urn:physics-ontology:concept:wave-function> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:quantum-mechanics> ;
+    skos:definition "Complex amplitude used to represent a pure quantum state in a chosen basis."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Wave function"@en .
+
+<urn:physics-ontology:concept:wave-interference> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:waves-and-acoustics> ;
+    skos:definition "Combination of overlapping wave disturbances."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Wave interference"@en .
+
+<urn:physics-ontology:concept:work> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:mechanics> ;
+    skos:definition "Energy transferred by a force acting through displacement."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Work"@en .
+
+<urn:physics-ontology:concept:atomic-structure> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:quantum-mechanics> ;
+    skos:definition "Organization of an atom's nucleus and bound electrons."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Atomic structure"@en ;
+    skos:related <urn:physics-ontology:concept:spectroscopy> .
+
+<urn:physics-ontology:concept:computational-fluid-dynamics> a skos:Concept ;
+    skos:altLabel "CFD"@en ;
+    skos:broader <urn:physics-ontology:concept:fluid-mechanics> ;
+    skos:definition "Numerical modeling of fluid flow."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Computational fluid dynamics"@en ;
+    skos:related <urn:physics-ontology:concept:ed-design-analysis> .
+
+<urn:physics-ontology:concept:ed-concept-selection> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-concepts> ;
+    skos:definition "Choosing promising alternatives using explicit criteria and evidence about how well each fits the challenge."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Concept selection"@en ;
+    skos:related <urn:physics-ontology:concept:ed-trade-study> .
+
+<urn:physics-ontology:concept:ed-design-analysis> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-analysis> ;
+    skos:definition "Evaluation of expected performance or feasibility using calculations, models, or engineering evidence."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Design analysis"@en ;
+    skos:related <urn:physics-ontology:concept:computational-fluid-dynamics> .
+
+<urn:physics-ontology:concept:ed-material-selection> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-production> ;
+    skos:definition "Comparing material properties, process compatibility, and project constraints to choose candidates for the design."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Material selection"@en ;
+    skos:related <urn:physics-ontology:concept:material-properties> .
+
+<urn:physics-ontology:concept:ed-prototype-test> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-analysis> ;
+    skos:definition "An experiment with a prototype that addresses a specific question about the proposed design."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Prototype testing"@en ;
+    skos:related <urn:physics-ontology:concept:ed-test-plan> .
+
+<urn:physics-ontology:concept:ed-stakeholder-needs> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-framing> ;
+    skos:definition "Outcomes and expectations gathered from people and organizations affected by the design."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Stakeholder needs"@en ;
+    skos:related <urn:physics-ontology:concept:ed-validation> .
+
+<urn:physics-ontology:concept:ed-technical-requirement> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-requirements> ;
+    skos:definition "A statement of a capability, characteristic, or constraint that the design must satisfy and that can be evaluated."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Technical requirement"@en ;
+    skos:related <urn:physics-ontology:concept:ed-verification> .
+
+<urn:physics-ontology:concept:ed-test-plan> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-verification-validation> ;
+    skos:definition "A document identifying what will be tested, the conditions, the evidence to collect, and how results will be evaluated."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Test plan"@en ;
+    skos:related <urn:physics-ontology:concept:ed-prototype-test> .
+
+<urn:physics-ontology:concept:ed-traceability> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-requirements> ;
+    skos:definition "Links that record how a requirement derives from a need, where it is implemented, and what evidence evaluates it."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Requirements traceability"@en ;
+    skos:related <urn:physics-ontology:concept:ed-verification-matrix> .
+
+<urn:physics-ontology:concept:ed-trade-study> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-concepts> ;
+    skos:definition "A structured comparison of alternatives that records criteria, evidence, assumptions, and trade-offs."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Trade study"@en ;
+    skos:related <urn:physics-ontology:concept:ed-concept-selection> .
+
+<urn:physics-ontology:concept:ed-validation> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-verification-validation> ;
+    skos:definition "Evaluating whether a product meets stakeholder needs and fulfills its intended purpose in the intended context."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Validation"@en ;
+    skos:related <urn:physics-ontology:concept:ed-stakeholder-needs> .
+
+<urn:physics-ontology:concept:ed-verification> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-verification-validation> ;
+    skos:definition "Evaluating whether a product satisfies specified requirements."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Verification"@en ;
+    skos:related <urn:physics-ontology:concept:ed-technical-requirement> .
+
+<urn:physics-ontology:concept:ed-verification-matrix> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:ed-verification-validation> ;
+    skos:definition "A record connecting each requirement to its verification method, status, and evidence."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Verification matrix"@en ;
+    skos:related <urn:physics-ontology:concept:ed-traceability> .
+
+<urn:physics-ontology:concept:heat-exchanger> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:heat-transfer> ;
+    skos:definition "Device that transfers thermal energy between media."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Heat exchanger"@en ;
+    skos:related <urn:physics-ontology:concept:convection> .
+
+<urn:physics-ontology:concept:measurement-instrument> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:measurement-and-metrology> ;
+    skos:definition "Device used to obtain a measured value or signal."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Measurement instrument"@en .
+
+<urn:physics-ontology:concept:particle-collision> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:nuclear-and-particle-physics> ;
+    skos:definition "Interaction between incident particles that can produce outgoing particles."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Particle collision"@en .
+
+<urn:physics-ontology:concept:pressure> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:fluid-mechanics> ;
+    skos:definition "Normal force per unit area."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Pressure"@en ;
+    skos:related <urn:physics-ontology:concept:sound> .
+
+<urn:physics-ontology:concept:special-relativity> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:relativity> ;
+    skos:definition "Theory relating spacetime measurements in inertial frames."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Special relativity"@en .
+
+<urn:physics-ontology:concept:spectroscopy> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:optics> ;
+    skos:definition "Study of the distribution of radiation with frequency or wavelength."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Spectroscopy"@en ;
+    skos:related <urn:physics-ontology:concept:atomic-structure> .
+
+<urn:physics-ontology:concept:turbulence> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:fluid-flow> ;
+    skos:definition "Irregular fluid motion with fluctuations across scales."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Turbulence"@en ;
+    skos:related <urn:physics-ontology:concept:vorticity> .
+
+<urn:physics-ontology:concept:vorticity> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:fluid-flow> ;
+    skos:definition "Curl of the velocity field."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Vorticity"@en ;
+    skos:related <urn:physics-ontology:concept:turbulence> .
+
+<urn:physics-ontology:concept:convection> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:heat-transfer> ;
+    skos:definition "Heat transport involving the bulk motion of a fluid."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Convection"@en ;
+    skos:related <urn:physics-ontology:concept:heat-exchanger> .
+
+<urn:physics-ontology:concept:geometric-optics> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:optics> ;
+    skos:definition "Approximation that represents light propagation with rays."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Geometric optics"@en .
+
+<urn:physics-ontology:concept:material-properties> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:condensed-matter-physics> ;
+    skos:definition "Quantities describing how materials respond to physical conditions."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Material properties"@en ;
+    skos:related <urn:physics-ontology:concept:ed-material-selection> .
+
+<urn:physics-ontology:concept:mechanical-wave> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:waves-and-acoustics> ;
+    skos:definition "Disturbance propagated through a material medium."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Mechanical wave"@en .
+
+<urn:physics-ontology:concept:sound> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:mechanical-wave> ;
+    skos:definition "Mechanical waves that propagate through a medium."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Sound"@en ;
+    skos:related <urn:physics-ontology:concept:pressure> .
+
+<urn:physics-ontology:concept:ed-analysis> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:engineering-design> ;
+    skos:definition "Using reasoning, models, and experimental representations to reduce uncertainty about a design."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Analysis and prototyping"@en .
+
+<urn:physics-ontology:concept:relativity> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:physics> ;
+    skos:definition "Study of spacetime symmetries, relativistic motion and gravitation."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Relativity"@en .
+
+<urn:physics-ontology:concept:astrophysics-and-cosmology> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:physics> ;
+    skos:definition "Application of physics to astronomical systems and the universe."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Astrophysics and cosmology"@en .
+
+<urn:physics-ontology:concept:ed-architecture> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:engineering-design> ;
+    skos:definition "Deciding how functions and subsystems fit together and how they interact."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "System and product architecture"@en .
+
+<urn:physics-ontology:concept:ed-concepts> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:engineering-design> ;
+    skos:definition "Creating alternatives and comparing them against the requirements and project priorities."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Concept generation and selection"@en .
+
+<urn:physics-ontology:concept:ed-framing> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:engineering-design> ;
+    skos:definition "Understanding who needs a solution, what problem they face, and the context in which a solution must work."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Problem framing"@en .
+
+<urn:physics-ontology:concept:ed-production> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:engineering-design> ;
+    skos:definition "Making design choices that support feasible manufacture, assembly, and transition into production."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Design for production"@en .
+
+<urn:physics-ontology:concept:ed-requirements> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:engineering-design> ;
+    skos:definition "Turning stakeholder needs into measurable expectations and identifying the limits within which the design must operate."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Requirements and constraints"@en .
+
+<urn:physics-ontology:concept:ed-verification-validation> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:engineering-design> ;
+    skos:definition "Gathering evidence that a design satisfies its requirements and serves its intended purpose."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Verification and validation"@en .
+
+<urn:physics-ontology:concept:heat-transfer> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:thermodynamics> ;
+    skos:definition "Energy transfer driven by temperature differences."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Heat transfer"@en .
+
+<urn:physics-ontology:concept:measurement-and-metrology> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:physics> ;
+    skos:definition "Study of physical measurement, units and uncertainty."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Measurement and metrology"@en .
+
+<urn:physics-ontology:concept:waves-and-acoustics> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:physics> ;
+    skos:definition "Propagation of disturbances and the physics of sound."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Waves and acoustics"@en .
+
+<urn:physics-ontology:concept:nuclear-and-particle-physics> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:physics> ;
+    skos:definition "Study of atomic nuclei and elementary particles."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Nuclear and particle physics"@en .
+
+<urn:physics-ontology:concept:optics> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:physics> ;
+    skos:definition "Study of light propagation and its interaction with matter."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Optics"@en .
+
+<urn:physics-ontology:concept:fluid-flow> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:fluid-mechanics> ;
+    skos:definition "Motion of a liquid or gas."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Fluid flow"@en .
+
+<urn:physics-ontology:concept:thermodynamics> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:physics> ;
+    skos:definition "Study of heat, work and the macroscopic behavior of systems."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Thermodynamics"@en .
+
+<urn:physics-ontology:concept:condensed-matter-physics> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:physics> ;
+    skos:definition "Study of collective behavior in solids and other condensed phases."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Condensed matter physics"@en .
+
+<urn:physics-ontology:concept:engineering-design> a skos:Concept ;
+    skos:definition "An iterative practice of defining needs, developing alternatives, and evaluating solutions within constraints."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:engineering-design> ;
+    skos:prefLabel "Engineering Design"@en .
+
+<urn:physics-ontology:concept:fluid-mechanics> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:physics> ;
+    skos:definition "Study of liquids and gases at rest and in motion."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Fluid mechanics"@en .
+
+<urn:physics-ontology:concept:quantum-mechanics> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:physics> ;
+    skos:definition "Framework for predicting physical behavior at quantum scales."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Quantum mechanics"@en .
+
+<urn:physics-ontology:concept:mechanics> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:physics> ;
+    skos:definition "Study of motion and the forces that change it."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Mechanics"@en .
+
+<urn:physics-ontology:concept:electromagnetism> a skos:Concept ;
+    skos:broader <urn:physics-ontology:concept:physics> ;
+    skos:definition "Study of electric and magnetic fields and their interaction with matter."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Electromagnetism"@en .
+
+<urn:physics-ontology:concept:physics> a skos:Concept ;
+    skos:definition "The study of matter, energy, motion, and their interactions."@en ;
+    skos:inScheme <urn:physics-ontology:scheme:physics> ;
+    skos:prefLabel "Physics"@en .
+
+<urn:physics-ontology:scheme:engineering-design> a skos:ConceptScheme ;
+    skos:hasTopConcept <urn:physics-ontology:concept:engineering-design> ;
+    skos:prefLabel "Engineering Design"@en .
+
+<urn:physics-ontology:scheme:physics> a skos:ConceptScheme ;
+    skos:hasTopConcept <urn:physics-ontology:concept:physics> ;
+    skos:prefLabel "Physics"@en .
+
